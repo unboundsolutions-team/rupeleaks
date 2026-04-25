@@ -1,0 +1,680 @@
+
+> rupeeleaks@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.30
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 4.5s
+   Reload env: .env.local
+   Reload env: .env.local
+ ○ Compiling /results ...
+ ✓ Compiled /results in 10.5s (1579 modules)
+ GET / 200 in 10864ms
+ GET /results 200 in 10860ms
+ GET / 200 in 76ms
+ ○ Compiling /api/audit ...
+ ✓ Compiled /api/audit in 969ms (263 modules)
+ POST /api/audit 200 in 13610ms
+ ○ Compiling /results ...
+ ✓ Compiled /results in 678ms (813 modules)
+ ✓ Compiled in 1711ms (1568 modules)
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\page.js:1:9553
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\page.js:1:9598)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\app\\results\\page.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 2.8s (1781 modules)
+ GET / 500 in 3586ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ GET /results 500 in 63ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ GET /results 500 in 26ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ GET /results 500 in 32ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ GET /results 500 in 26ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\page.js:1:9553
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\page.js:1:9598)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/'
+}
+ GET / 500 in 33ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js
+- D:\Karan Projects\Rupee Leaks\.next\server\pages\_document.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\build\utils.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-middleware.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js
+- D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:198:28)
+    at D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (D:\Karan Projects\Rupee Leaks\.next\server\webpack-runtime.js:162:22)
+    at D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400395
+    at Object.<anonymous> (D:\Karan Projects\Rupee Leaks\.next\server\app\results\page.js:1:400440)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\require.js:109:84)
+    at D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\base-server.js:818:17)
+    at async D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (D:\Karan Projects\Rupee Leaks\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\webpack-runtime.js',
+    'D:\\Karan Projects\\Rupee Leaks\\.next\\server\\pages\\_document.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\require.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\load-components.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\build\\utils.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'D:\\Karan Projects\\Rupee Leaks\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/results'
+}
+ GET /results 500 in 23ms
+ ✓ Compiled in 5.3s (1797 modules)
+ ✓ Compiled in 3.9s (1797 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Karan Projects\Rupee Leaks\.next\cache\webpack\client-development\0.pack.gz_' -> 'D:\Karan Projects\Rupee Leaks\.next\cache\webpack\client-development\0.pack.gz'
+ ✓ Compiled in 2.4s (1797 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 658ms (1786 modules)
+ GET / 404 in 869ms
+ ✓ Compiled in 1195ms (977 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Karan Projects\Rupee Leaks\.next\cache\webpack\client-development\4.pack.gz_' -> 'D:\Karan Projects\Rupee Leaks\.next\cache\webpack\client-development\4.pack.gz'

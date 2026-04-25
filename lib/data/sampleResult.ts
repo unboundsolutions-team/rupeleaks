@@ -1,0 +1,48 @@
+import type { AuditResult } from "@/lib/types";
+
+export const sampleResult: AuditResult = {
+  auditedUrl: "https://demo-store.myshopify.com",
+  auditedAt: "2026-04-11T11:10:00.000Z",
+  resultSource: "cached",
+  cacheExpiresAt: "2026-04-11T11:25:00.000Z",
+  healthScore: 58,
+  verdict: "NEEDS_WORK",
+  desktop: {
+    performanceScore: 63,
+    seoScore: 74,
+    accessibilityScore: 56,
+    bestPracticesScore: 69,
+    lcpSeconds: 3.8,
+    lcpSecondsExact: 3.8,
+    tbtMilliseconds: 240,
+    cls: 0.11,
+    fcpSeconds: 2.1,
+  },
+  mobile: {
+    performanceScore: 43,
+    seoScore: 74,
+    accessibilityScore: 56,
+    bestPracticesScore: 69,
+    lcpSeconds: 6.1,
+    lcpSecondsExact: 6.1,
+    tbtMilliseconds: 420,
+    cls: 0.18,
+    fcpSeconds: 3.3,
+  },
+  desktopRevenue: {
+    currentRevenue: 625000,
+    potentialRevenue: 657813,
+    revenueLostMonth: 32813,
+    revenueLostYear: 393756,
+    confidenceLevel: 85,
+    marginOfError: 12,
+  },
+  mobileRevenue: {
+    currentRevenue: 625000,
+    potentialRevenue: 689063,
+    revenueLostMonth: 64063,
+    revenueLostYear: 768756,
+    confidenceLevel: 82,
+    marginOfError: 14,
+  },
+};
